@@ -1,0 +1,8 @@
+**/build/
+**/unpacked/
+**/*.exe
+**/*.dll
+**/*.a
+**/*.o
+**/*.obj
+**/*.csv
